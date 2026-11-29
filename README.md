@@ -279,7 +279,7 @@ French needs two details of its own:
 | Detail | Why |
 | --- | --- |
 | An elided word is split off and spelled out, as in Italian | `l'eau` and `qu'il` would otherwise lose `le` and `que`. It adds 1% more links and keeps 14 levels |
-| A word spelled without the ligature takes its twin's level | The word list holds 43 words in both spellings, `coeur` and `cœur`, and the dictionary writes only `cœur`. `emit_artifact.py` gives `coeur` the level of `cœur`. Without it 33 words have no level, `coeur` at rank 613 and `voeu` at 4,564 among them |
+| A word spelled without the ligature takes its twin's level | The dictionary writes only `cæcum`. wordbands sums `coeur` into `cœur` before ranking, but leaves `ae` alone, so its list holds both `caecum` and `cæcum`. `emit_artifact.py` gives `caecum` the level of `cæcum` |
 
 ## Spanish
 

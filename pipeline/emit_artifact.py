@@ -25,7 +25,7 @@ core = json.load(open(f"{lang}_core.json"))
 n = max(core.values()) + 1
 assert n < len(DIGITS), f"{lang} peels into {n} levels, more than one digit holds"
 
-# The corpus writes both coeur and cœur, and the dictionary only the ligature, so a word
+# The corpus writes both caecum and cæcum, and the dictionary only the ligature, so a word
 # spelled without it takes the level of its twin spelled with it.
 UNLIGATE = str.maketrans({"œ": "oe", "æ": "ae"})
 lower = [w.lower() for w in ranked]
